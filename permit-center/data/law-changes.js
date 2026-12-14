@@ -1,1 +1,1 @@
-(window.__VPC_DATA=window.__VPC_DATA||{})["data/law-changes.json"]={"updated":"2026-12-13","changes":[],"errors":[]};
+(window.__VPC_DATA=window.__VPC_DATA||{})["data/law-changes.json"]={"updated":"2026-12-14","changes":[],"errors":[]};
